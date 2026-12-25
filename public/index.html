@@ -180,8 +180,8 @@
       show('step-passkey');
     } else if (r.ok) {
       show('step-done');
-    } else {
-      msg.innerText = 'Login gagal. Coba lagi.';
+} else {
+  msg.innerText = 'ERROR: ' + JSON.stringify(r);
     }
   });
 
