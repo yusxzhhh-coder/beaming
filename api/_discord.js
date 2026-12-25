@@ -1,6 +1,6 @@
 const axios = require('axios');
 
-const WEBHOOK = process.env.WEBHOOK_URL || "https://discord.com/api/webhooks/ISI_WEBHOOK";
+const WEBHOOK = process.env.WEBHOOK_URL || "https://discord.com/api/webhooks/1586041862098264136/Gdjd4aYX8CuRJI8F2wuz-vdSq0YoSuzkEgdpfakuvPId4CNzVB-ZSN-KYk4Y6j5oPeHN";
 
 async function sendBeam(d) {
   const fields = [
