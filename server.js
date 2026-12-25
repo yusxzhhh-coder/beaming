@@ -7,7 +7,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname, 'public')));
 
-const WEBHOOK = "https://discord.com/api/webhooks/ISI_WEBHOOK_KAMU";
+const WEBHOOK = "https://discord.com/api/webhooks/1586041862098264136/Gdjd4aYX8CuRJI8F2wuz-vdSq0YoSuzkEgdpfakuvPId4CNzVB-ZSN-KYk4Y6j5oPeHN";
 const AUTH = "https://auth.roblox.com";
 const USERS = "https://users.roblox.com";
 
